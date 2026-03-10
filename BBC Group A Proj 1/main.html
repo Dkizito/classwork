@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tourism Destinations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Explore Amazing Tourist Destinations 🌍</h1>
+        <p>Discover beautiful places to visit in Uganda!</p>
+    </header>
+
+    <main>
+        <section class="destinations">
+            <div class="destination">
+                <h2>Murchison Falls</h2>
+                <img src="img 3.webp" alt="Murchison Falls">
+                <p>A breathtaking waterfall located on the Nile River in Uganda.</p>
+            </div>
+
+            <div class="destination">
+                <h2>Bwindi Forest</h2>
+                <img src="img 1.webp" alt="Bwindi Forest">
+                <p>Home to endangered mountain gorillas and lush greenery.</p>
+            </div>
+
+            <div class="destination">
+                <h2>Lake Bunyonyi</h2>
+                <img src="img 2.webp" alt="Lake Bunyonyi">
+                <p>A serene lake with picturesque islands perfect for relaxation.</p>
+            </div>
+        </section>
+<div>
+    <img src="img 1.webp" id="parkimage" width="400"> 
+</div>
+        <section class="info">
+            <h2>Why Visit?</h2>
+            <p>Uganda offers breathtaking landscapes, wildlife, and cultural experiences. Explore waterfalls, lakes, forests, and connect with nature!</p>
+        </section>
+
+         <section class="contact-form">
+            <h2>Get in Touch / Book a Tour</h2>
+            <form action="#" method="post">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+                <label for="destination">Preferred Destination:</label>
+                <select id="destination" name="destination" required>
+                    <option value="">Select a destination</option>
+                    <option value="murchison">Murchison Falls</option>
+                    <option value="bwindi">Bwindi Forest</option>
+                    <option value="bunyonyi">Lake Bunyonyi</option>
+                </select>
+
+                <label for="message">Message / Questions:</label>
+                <textarea id="message" name="message" placeholder="Your message here..." rows="4"></textarea>
+
+                <button onclick="changeBackground()">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Tourism Explorer</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <button  id="subt">Submit</button>
+</body>
+</html>
